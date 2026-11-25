@@ -1,0 +1,31 @@
+[project]
+name = "fake-news-detector"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sahran mansoor", email = "sahranmansoor@proton.me" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.6.0",
+    "kagglehub>=1.0.3",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+fake-news-detector = "fake_news_detector:main"
+
+[build-system]
+requires = ["uv_build>=0.9.27,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+]
