@@ -1,0 +1,23 @@
+{
+  "best_model": "logreg",
+  "labels": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "metrics": {
+    "logreg": {
+      "accuracy": 0.9849124152921621,
+      "f1_macro": 0.9847895217826361,
+      "f1_fake": 0.9834223096375386
+    },
+    "naive_bayes": {
+      "accuracy": 0.958317350722414,
+      "f1_macro": 0.958052890310353,
+      "f1_fake": 0.9547222222222222
+    }
+  },
+  "n_train": 31282,
+  "n_test": 7821,
+  "trained_at_utc": "2026-12-15T16:05:11.216887+00:00",
+  "sklearn_version": "1.10.0"
+}
